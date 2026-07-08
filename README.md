@@ -228,7 +228,7 @@ Displays the most frequently occurring words in the Airbnb reviews.
 Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/Airbnb-Review-Summarization.git
+git clone https://github.com/jamesalwin1/Airbnb-Review-Summarization.git
 ```
 
 Navigate to the project directory:
